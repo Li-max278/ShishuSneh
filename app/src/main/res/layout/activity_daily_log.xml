@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daily Activity Log"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#2D3436" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quickly record baby's routines"
+        android:textColor="#636E72"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Input Area -->
+    <EditText
+        android:id="@+id/etLogNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., Drank 100ml milk"
+        android:background="@android:drawable/editbox_background"
+        android:padding="15dp"
+        android:minHeight="100dp"
+        android:gravity="top"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnSaveLog"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Save Activity"
+        android:backgroundTint="#6C5CE7"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Display Area -->
+    <TextView
+        android:id="@+id/tvLastLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No activities logged yet today."
+        android:textSize="16sp"
+        android:textColor="#2D3436"
+        android:padding="16dp"
+        android:background="#F0F2F5" />
+
+</LinearLayout>
